@@ -1,0 +1,21 @@
+openapi: 3.0.1
+info:
+  title: labor-app-day
+  description: Repository for Flask Application. Created Automatically!!
+  x-cortex-tag: labor-app-day
+  x-cortex-git:
+    github:
+      repository: cremerica/labor-app-day
+  x-cortex-owners:
+  - channel: ""
+    type: SLACK
+  - email: ""
+    type: EMAIL
+  - name: ""
+    provider: CORTEX
+    type: GROUP
+  x-cortex-service-groups:
+  - flask
+  x-cortex-custom-metadata:
+    cortex-template-version: 0.2
+    cortex-generated-timestamp: 2025-09-02T14:53:36.620438208

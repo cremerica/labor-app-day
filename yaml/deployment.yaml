@@ -1,0 +1,33 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: labor-app-day
+  labels:
+    app: labor-app-day
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: labor-app-day
+  template:
+    metadata:
+      labels:
+        app: labor-app-day
+    spec:
+      containers:
+      - name: labor-app-day
+        image: us-central1-docker.pkg.dev/erudite-bloom-470513-k9/labor-app-day-repo/labor-app-day:latest
+        ports:
+        - containerPort: 5000
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: labor-app-day-service
+spec:
+  selector:
+    app: labor-app-day
+  ports:
+  - port: 80
+    targetPort: 5000
+  type: LoadBalancer
